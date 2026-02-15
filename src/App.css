@@ -1,0 +1,83 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.login, .quiz-list, .create-quiz, .take-quiz, .result {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.login form, .create-quiz form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.quiz-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question {
+  margin: 20px 0;
+}
+
+.question input {
+  margin: 5px 0;
+}
+
+.timer {
+  font-size: 20px;
+  color: red;
+}
+
+.result .review-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: left;
+}
+
+.correct {
+  color: green;
+}
+
+.incorrect {
+  color: red;
+}
+
+.take-quiz .question .options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.take-quiz .question button {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  text-align: left;
+}
